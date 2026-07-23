@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+section{
+    width: 800px;
+    height: 500px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+
+   
+}
+.welcome,.login{
+width: 50%;
+height: 100%;
+flex:1;
+
+}
+.welcome{
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:#f2f2f2;
+    border-top-right-radius:90px;
+    border-bottom-right-radius:90px;
+    p{
+        font-size: 12px;
+        color: #f2f2f2;
+    }
+  
+}
+
+.form-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+   
+
+    h2{
+        font-size: 20px;
+        color: red;
+        text-align: center;
+    }
+    p{
+        font-size: 12px;
+        color: #333;
+    }
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    span{
+        font-size: 20px;
+        color: red;
+        margin: 0 10px;
+        cursor: pointer;
+    }
+}
+.form-p{
+ font-size: 12px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    input{
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        outline: none;
+    }
+}
+input:active, input:focus{
+    border: 1px solid red;
+}
+.btn2{
+    padding: 10px 60px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+   background-color:red;
+}
+.btn2:hover{
+    background-color: rgb(245, 98, 98);
+}
+.help{
+    display: flex;
+    justify-content: space-between;
+    margin:0 50px;
+    border:none;
+    font-size: 12px;
+}
+.sign-up-link:hover, .help-link:hover{
+    color: red;
+}
